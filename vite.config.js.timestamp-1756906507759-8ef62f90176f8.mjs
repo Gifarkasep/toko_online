@@ -1,0 +1,22 @@
+// vite.config.js
+import { defineConfig } from "file:///D:/GIFARNGODING/Laravel%20dan%20PHP/pemesanan-online/node_modules/vite/dist/node/index.js";
+import laravel from "file:///D:/GIFARNGODING/Laravel%20dan%20PHP/pemesanan-online/node_modules/laravel-vite-plugin/dist/index.js";
+var vite_config_default = defineConfig({
+  // Properti 'base' ini yang paling penting untuk mengatasi masalah di HP
+  base: process.env.VITE_ASSET_URL,
+  server: {
+    hmr: {
+      host: "localhost"
+    }
+  },
+  plugins: [
+    laravel({
+      input: ["resources/css/app.css", "resources/js/app.js"],
+      refresh: true
+    })
+  ]
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJEOlxcXFxHSUZBUk5HT0RJTkdcXFxcTGFyYXZlbCBkYW4gUEhQXFxcXHBlbWVzYW5hbi1vbmxpbmVcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIkQ6XFxcXEdJRkFSTkdPRElOR1xcXFxMYXJhdmVsIGRhbiBQSFBcXFxccGVtZXNhbmFuLW9ubGluZVxcXFx2aXRlLmNvbmZpZy5qc1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vRDovR0lGQVJOR09ESU5HL0xhcmF2ZWwlMjBkYW4lMjBQSFAvcGVtZXNhbmFuLW9ubGluZS92aXRlLmNvbmZpZy5qc1wiO2ltcG9ydCB7IGRlZmluZUNvbmZpZyB9IGZyb20gJ3ZpdGUnO1xuaW1wb3J0IGxhcmF2ZWwgZnJvbSAnbGFyYXZlbC12aXRlLXBsdWdpbic7XG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gICAgLy8gUHJvcGVydGkgJ2Jhc2UnIGluaSB5YW5nIHBhbGluZyBwZW50aW5nIHVudHVrIG1lbmdhdGFzaSBtYXNhbGFoIGRpIEhQXG4gICAgYmFzZTogcHJvY2Vzcy5lbnYuVklURV9BU1NFVF9VUkwsXG5cbiAgICBzZXJ2ZXI6IHtcbiAgICAgICAgaG1yOiB7XG4gICAgICAgICAgICBob3N0OiBcImxvY2FsaG9zdFwiLFxuICAgICAgICB9LFxuICAgIH0sXG4gICAgcGx1Z2luczogW1xuICAgICAgICBsYXJhdmVsKHtcbiAgICAgICAgICAgIGlucHV0OiBbJ3Jlc291cmNlcy9jc3MvYXBwLmNzcycsICdyZXNvdXJjZXMvanMvYXBwLmpzJ10sXG4gICAgICAgICAgICByZWZyZXNoOiB0cnVlLFxuICAgICAgICB9KSxcbiAgICBdLFxufSk7XG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQThVLFNBQVMsb0JBQW9CO0FBQzNXLE9BQU8sYUFBYTtBQUVwQixJQUFPLHNCQUFRLGFBQWE7QUFBQTtBQUFBLEVBRXhCLE1BQU0sUUFBUSxJQUFJO0FBQUEsRUFFbEIsUUFBUTtBQUFBLElBQ0osS0FBSztBQUFBLE1BQ0QsTUFBTTtBQUFBLElBQ1Y7QUFBQSxFQUNKO0FBQUEsRUFDQSxTQUFTO0FBQUEsSUFDTCxRQUFRO0FBQUEsTUFDSixPQUFPLENBQUMseUJBQXlCLHFCQUFxQjtBQUFBLE1BQ3RELFNBQVM7QUFBQSxJQUNiLENBQUM7QUFBQSxFQUNMO0FBQ0osQ0FBQzsiLAogICJuYW1lcyI6IFtdCn0K

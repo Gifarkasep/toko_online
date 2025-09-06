@@ -1,0 +1,24 @@
+// vite.config.js
+import { defineConfig } from "file:///D:/GIFARNGODING/Laravel%20dan%20PHP/pemesanan-online/node_modules/vite/dist/node/index.js";
+import laravel from "file:///D:/GIFARNGODING/Laravel%20dan%20PHP/pemesanan-online/node_modules/laravel-vite-plugin/dist/index.js";
+var vite_config_default = defineConfig({
+  // Properti 'base' ini yang paling penting untuk mengatasi masalah di HP
+  base: process.env.VITE_ASSET_URL,
+  server: {
+    host: "0.0.0.0",
+    // Tambahkan baris ini
+    hmr: {
+      host: process.env.VITE_ASSET_URL.replace(/^https?:\/\//, "")
+    }
+  },
+  plugins: [
+    laravel({
+      input: ["resources/css/app.css", "resources/js/app.js"],
+      refresh: true
+    })
+  ]
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJEOlxcXFxHSUZBUk5HT0RJTkdcXFxcTGFyYXZlbCBkYW4gUEhQXFxcXHBlbWVzYW5hbi1vbmxpbmVcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIkQ6XFxcXEdJRkFSTkdPRElOR1xcXFxMYXJhdmVsIGRhbiBQSFBcXFxccGVtZXNhbmFuLW9ubGluZVxcXFx2aXRlLmNvbmZpZy5qc1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vRDovR0lGQVJOR09ESU5HL0xhcmF2ZWwlMjBkYW4lMjBQSFAvcGVtZXNhbmFuLW9ubGluZS92aXRlLmNvbmZpZy5qc1wiO2ltcG9ydCB7IGRlZmluZUNvbmZpZyB9IGZyb20gJ3ZpdGUnO1xuaW1wb3J0IGxhcmF2ZWwgZnJvbSAnbGFyYXZlbC12aXRlLXBsdWdpbic7XG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gICAgLy8gUHJvcGVydGkgJ2Jhc2UnIGluaSB5YW5nIHBhbGluZyBwZW50aW5nIHVudHVrIG1lbmdhdGFzaSBtYXNhbGFoIGRpIEhQXG4gICAgYmFzZTogcHJvY2Vzcy5lbnYuVklURV9BU1NFVF9VUkwsXG5cbiAgICBzZXJ2ZXI6IHtcbiAgICAgICAgaG9zdDogJzAuMC4wLjAnLCAvLyBUYW1iYWhrYW4gYmFyaXMgaW5pXG4gICAgICAgIGhtcjoge1xuICAgICAgICAgICAgaG9zdDogcHJvY2Vzcy5lbnYuVklURV9BU1NFVF9VUkwucmVwbGFjZSgvXmh0dHBzPzpcXC9cXC8vLCAnJyksXG4gICAgICAgIH0sXG4gICAgfSxcbiAgICBwbHVnaW5zOiBbXG4gICAgICAgIGxhcmF2ZWwoe1xuICAgICAgICAgICAgaW5wdXQ6IFsncmVzb3VyY2VzL2Nzcy9hcHAuY3NzJywgJ3Jlc291cmNlcy9qcy9hcHAuanMnXSxcbiAgICAgICAgICAgIHJlZnJlc2g6IHRydWUsXG4gICAgICAgIH0pLFxuICAgIF0sXG59KTtcbiJdLAogICJtYXBwaW5ncyI6ICI7QUFBOFUsU0FBUyxvQkFBb0I7QUFDM1csT0FBTyxhQUFhO0FBRXBCLElBQU8sc0JBQVEsYUFBYTtBQUFBO0FBQUEsRUFFeEIsTUFBTSxRQUFRLElBQUk7QUFBQSxFQUVsQixRQUFRO0FBQUEsSUFDSixNQUFNO0FBQUE7QUFBQSxJQUNOLEtBQUs7QUFBQSxNQUNELE1BQU0sUUFBUSxJQUFJLGVBQWUsUUFBUSxnQkFBZ0IsRUFBRTtBQUFBLElBQy9EO0FBQUEsRUFDSjtBQUFBLEVBQ0EsU0FBUztBQUFBLElBQ0wsUUFBUTtBQUFBLE1BQ0osT0FBTyxDQUFDLHlCQUF5QixxQkFBcUI7QUFBQSxNQUN0RCxTQUFTO0FBQUEsSUFDYixDQUFDO0FBQUEsRUFDTDtBQUNKLENBQUM7IiwKICAibmFtZXMiOiBbXQp9Cg==
